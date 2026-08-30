@@ -7,6 +7,15 @@ without launching Streamlit.
 
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Streamlit adds only the script's directory to sys.path; on a host like Render
+# the repo root is not present, so expose it explicitly for `src.*` imports.
+_REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(_REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(_REPO_ROOT))
+
 import streamlit as st
 
 from src.ui.query import _run_query

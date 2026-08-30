@@ -1,0 +1,6 @@
+pypdf>=5.0.0
+sentence-transformers>=6.0.0
+torch>=2.2
+chromadb>=1.5.9
+pytest>=9.0.0
+streamlit>=1.62.0

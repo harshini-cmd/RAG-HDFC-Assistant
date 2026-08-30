@@ -1,0 +1,13 @@
+# Generated corpus artifacts — keep directory layout only
+raw/html/*
+!raw/html/.gitkeep
+raw/pdf/*
+!raw/pdf/.gitkeep
+clean/*
+!clean/.gitkeep
+chunks/*
+!chunks/.gitkeep
+embeddings/*
+!embeddings/.gitkeep
+chroma/*
+!chroma/.gitkeep

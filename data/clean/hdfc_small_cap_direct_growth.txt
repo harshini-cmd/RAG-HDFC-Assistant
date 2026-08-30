@@ -1,0 +1,658 @@
+Source URL: https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth
+Fund facts (from page data):
+scheme_name: HDFC Small Cap Fund Direct Growth
+fund_name: HDFC Small Cap Fund
+amc: HDFC
+fund_house: HDFC Mutual Fund
+category: Equity
+sub_category: Small Cap
+super_category: HDFC Small Cap Fund
+scheme_type: Growth
+plan_type: Direct
+expense_ratio: 0.75
+exit_load: Exit load of 1% if redeemed within 1 year
+stamp_duty: 0.005% (from July 1st, 2020)
+min_sip_investment: 100
+min_investment_amount: 100
+mini_additional_investment: 100
+sip_allowed: yes
+lumpsum_allowed: yes
+benchmark: BSE 250 SmallCap TRI
+benchmark_name: BSE 250 SmallCap Total Return Index
+nfo_risk: Moderately High Riskometer
+description: The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.
+launch_date: 01-Jan-2013
+nav: 161.226
+nav_date: 28-Aug-2026
+aum: 41679.0037
+isin: INF179KA1RW5
+scheme_code: 130503
+sid_url: https://www.hdfcfund.com
+historic_exit_loads: cdsc: yes; note: Exit load of 1% if redeemed within 1 year; as_on_date: 2015-05-08T00:00:00; front_load: 0; back_load: 0 | cdsc: yes; note: Exit load of 2% if redeemed within 12 months, 1% if redeemed after 12 months but within 24 months and 0.50% if redeemed after 24 months but within 36 months; as_on_date: 2014-12-18T00:00:00; front_load: 0; back_load: 0 | cdsc: yes; note: Exit load of 2% if redeemed within 12 months and 1% if redeemed after 12 months but before 18 months; as_on_date: 2014-07-01T00:00:00; front_load: 0; back_load: 0 | cdsc: yes; note: Exit load of 1% if redeemed within 1 year; as_on_date: 2013-01-01T00:00:00; front_load: 0; back_load: 0
+
+HDFC Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
+Stocks
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+IPO
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+F&O
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Mutual Funds
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
++12.07
+%
+3Y annualised
++0.28
+%
+1D
+1M
+6M
+1Y
+3Y
+5Y
+All
+NAV: 28 Aug '26
+₹161.23
+Min. for SIP
+₹100
+Fund size (AUM)
+₹41,679.00 Cr
+Expense ratio
+0.75%
+Rating
+3
+Return calculator
+Monthly SIP
+One time
+Monthly investment
+₹5,000
+Over the past
+Total investment
+Would've become
+Historic returns
+Returns
+1 year
+₹60,000
+₹58,410
+-2.65
+%
+3 years
+₹1,80,000
+₹1,93,762
++
+7.65
+%
+5 years
+₹3,00,000
+₹4,16,200
++
+38.73
+%
+10 years
+₹6,00,000
+₹15,36,450
++
+156.08
+%
+Holdings (
+86
+)
+Name
+Sector
+Instruments
+Assets
+Repo
+Unspecified
+Repo
+9.94%
+Firstsource Solutions Ltd
+Industrials
+Equity
+4.24%
+Aster DM Healthcare Ltd
+Healthcare
+Equity
+3.89%
+Gabriel India Ltd
+Consumer Discretionary
+Equity
+3.34%
+eClerx Services Ltd
+Technology
+Equity
+2.85%
+Bank Of Baroda
+Financial
+Equity
+2.73%
+Krishna Institute Of Medical Sciences Ltd
+Healthcare
+Equity
+2.15%
+Eris Lifesciences Ltd
+Healthcare
+Equity
+2.10%
+Fortis Healthcare Ltd
+Healthcare
+Equity
+1.99%
+Indian Bank
+Financial
+Equity
+1.94%
+The Federal Bank Ltd
+Financial
+Equity
+1.79%
+Home First Finance Company India Ltd
+Financial
+Equity
+1.73%
+Apar Industries Ltd
+Diversified
+Equity
+1.62%
+PVR Ltd
+Consumer Discretionary
+Equity
+1.57%
+Sonata Software Ltd
+Technology
+Equity
+1.55%
+The Great Eastern Shipping Company Ltd
+Energy & Utilities
+Equity
+1.47%
+Vijaya Diagnostic Centre Ltd
+Healthcare
+Equity
+1.46%
+Chalet Hotels Ltd
+Consumer Discretionary
+Equity
+1.46%
+Suprajit Engineering Ltd
+Consumer Discretionary
+Equity
+1.43%
+Kalpataru Power Transmission Ltd
+Industrials
+Equity
+1.43%
+Pearl Global Industries Ltd
+Consumer Discretionary
+Equity
+1.42%
+Sudarshan Chemical Industries Ltd
+Materials
+Equity
+1.41%
+Godrej Consumer Products Ltd
+Consumer Staples
+Equity
+1.40%
+Aditya Vision Ltd
+Consumer Discretionary
+Equity
+1.35%
+Power Mech Projects Ltd
+Industrials
+Equity
+1.35%
+City Union Bank Ltd
+Financial
+Equity
+1.32%
+Timken India Ltd
+Industrials
+Equity
+1.32%
+Vardhman Textiles Ltd
+Consumer Discretionary
+Equity
+1.31%
+Blue Dart Express Ltd
+Industrials
+Equity
+1.25%
+Dodla Dairy Ltd
+Consumer Staples
+Equity
+1.24%
+Fiem Industries Ltd
+Consumer Discretionary
+Equity
+1.23%
+Equitas Small Finance Bank Ltd
+Financial
+Equity
+1.23%
+Akzo Nobel India Ltd
+Materials
+Equity
+1.22%
+JK Tyre & Industries Ltd
+Consumer Discretionary
+Equity
+1.09%
+Sharda Cropchem Ltd
+Materials
+Equity
+1.07%
+Transport Corporation Of India Ltd
+Industrials
+Equity
+1.06%
+LG Balakrishnan & Brothers Ltd
+Industrials
+Equity
+1.06%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+1.06%
+Redington Ltd
+Technology
+Equity
+1.05%
+Vishal Mega Mart Ltd.
+Consumer Staples
+Equity
+1.05%
+Zensar Technologies Ltd
+Technology
+Equity
+1.02%
+Voltamp Transformers Ltd
+Industrials
+Equity
+0.96%
+Shoppers Stop Ltd
+Consumer Discretionary
+Equity
+0.94%
+VRL Logistics Ltd
+Industrials
+Equity
+0.92%
+Kirloskar Ferrous Industries Ltd
+Materials
+Equity
+0.90%
+Chambal Fertilisers & Chemicals Ltd
+Materials
+Equity
+0.90%
+NRB Bearings Ltd
+Industrials
+Equity
+0.86%
+UTI Asset Management Company Ltd
+Financial
+Equity
+0.86%
+Tega Industries Ltd
+Industrials
+Equity
+0.83%
+Indigo Paints Ltd
+Materials
+Equity
+0.83%
+Lumax Industries Ltd
+Consumer Discretionary
+Equity
+0.77%
+The Anup Engineering Ltd
+Industrials
+Equity
+0.77%
+PNC Infratech Ltd
+Industrials
+Equity
+0.77%
+SKF India (Industrial) Ltd
+Industrials
+Equity
+0.73%
+Redtape Ltd
+Consumer Discretionary
+Equity
+0.71%
+Mastek Ltd
+Technology
+Equity
+0.71%
+Tata Steel Ltd
+Materials
+Equity
+0.70%
+DHFL VYSYA HOUSING FINANCE LIMITED EQ
+Financial
+Equity
+0.67%
+Bajaj Consumer Care Ltd
+Consumer Staples
+Equity
+0.67%
+Unichem Laboratories Ltd
+Healthcare
+Equity
+0.61%
+KEC International Ltd
+Diversified
+Equity
+0.56%
+Bajaj Electricals Ltd
+Consumer Discretionary
+Equity
+0.50%
+Ion Exchange (India) Ltd
+Industrials
+Equity
+0.49%
+Gateway Distriparks Ltd
+Industrials
+Equity
+0.47%
+Wakefit Innovations Ltd.
+Consumer Discretionary
+Equity
+0.46%
+Awfis Space Solutions Ltd.
+Industrials
+Equity
+0.45%
+GMM Pfaudler Ltd
+Industrials
+Equity
+0.44%
+GNA Axles Ltd
+Consumer Discretionary
+Equity
+0.42%
+Vesuvius India Ltd
+Industrials
+Equity
+0.42%
+La Opala RG Ltd
+Consumer Discretionary
+Equity
+0.42%
+Kei Industries Ltd
+Industrials
+Equity
+0.42%
+Insecticides (India) Ltd
+Materials
+Equity
+0.40%
+SKF India Ltd
+Industrials
+Equity
+0.39%
+IFGL Refractories Ltd
+Industrials
+Equity
+0.33%
+G R Infraprojects Ltd
+Industrials
+Equity
+0.32%
+Gujarat Pipavav Port Ltd
+Industrials
+Equity
+0.32%
+Emami Ltd
+Consumer Staples
+Equity
+0.32%
+Sula Vineyards Ltd
+Consumer Staples
+Equity
+0.25%
+Brainbees Solutions Ltd.
+Consumer Discretionary
+Equity
+0.25%
+Goodyear India Ltd
+Consumer Discretionary
+Equity
+0.25%
+DB Corp Ltd
+Industrials
+Equity
+0.24%
+Carborundum Universal Ltd
+Materials
+Equity
+0.17%
+BEML Ltd
+Industrials
+Equity
+0.17%
+Jupiter Life Line Hospitals Ltd.
+Healthcare
+Equity
+0.14%
+TCI Express Ltd
+Industrials
+Equity
+0.06%
+Net Current Assets
+Unspecified
+Net Current Assets
+0.04%
+See All
+Minimum investments
+Min. for 1st investment
+₹100
+Min. for 2nd investment
+₹100
+Min. for SIP
+₹100
+Understand terms
+Annualised returns
+Average of the yearly returns of a mutual fund over a given period.
+Absolute returns
+The total return of a mutual fund over a given period.
+Returns and rankings
+Annualised returns
+Absolute returns
+Name
+3Y
+5Y
+10Y
+All
+Fund returns
++12.1%
++16.6%
++17.9%
++18.5%
+Category average (
+Equity Small Cap
+)
++19.7%
++22.6%
++16.1%
+--
+Rank (
+Equity Small Cap
+)
+33
+16
+5
+--
+Understand terms
+Expense ratio
+A fee payable to a mutual fund house for managing your mutual fund investments.     It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
+Tax
+A percentage of your capital gains payable to the government upon exiting your mutual fund investments.     Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.
+Exit load
+A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
+Stamp duty
+A form of tax payable for the purchase or sale of an asset or security.
+Exit Load
+08 May 2015
+Exit load of 1% if redeemed within 1 year
+18 Dec 2014
+Exit load of 2% if redeemed within 12 months, 1% if redeemed after 12 months but within 24 months and 0.50% if redeemed after 24 months but within 36 months
+01 Jul 2014
+Exit load of 2% if redeemed within 12 months and 1% if redeemed after 12 months but before 18 months
+01 Jan 2013
+Exit load of 1% if redeemed within 1 year
+Exit load, stamp duty and tax
+Exit load
+Exit load of 1% if redeemed within 1 year
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+Check past data
+About Us
+Pricing
+Blog
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+About Us
+Help & Support
+Glossary
+NRI Demat Account
+Show More
+Others:
+NSE
+BSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
+Mutual Funds
+:
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+Others
+Stocks
+:
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+Others

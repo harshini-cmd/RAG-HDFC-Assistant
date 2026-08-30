@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: hdfc-funds-faq
+    runtime: python
+    repo: https://github.com/harshini-cmd/RAG-HDFC-Assistant
+    plan: free
+    region: singapore
+    healthCheckPath: /_stcore/health
+    buildCommand: >
+      pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+      pip install -r requirements.txt
+    startCommand: streamlit run src/ui/app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: MISTRAL_API_KEY
+        sync: false

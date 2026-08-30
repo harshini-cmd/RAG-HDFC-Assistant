@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-08-30T07:01:58.541166+00:00",
+  "total_chunks": 39,
+  "target_chunk_tokens": 500,
+  "overlap_tokens": 60,
+  "funds": {
+    "hdfc_balanced_advantage_direct_growth": {
+      "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth",
+      "chunk_count": 17
+    },
+    "hdfc_elss_tax_saver_direct_growth": {
+      "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "chunk_count": 5
+    },
+    "hdfc_flexi_cap_direct_growth": {
+      "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "chunk_count": 6
+    },
+    "hdfc_large_cap_direct_growth": {
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "chunk_count": 5
+    },
+    "hdfc_small_cap_direct_growth": {
+      "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "chunk_count": 6
+    }
+  }
+}
